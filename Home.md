@@ -26,4 +26,4 @@
  3. User Profile:ユーザープロファイル(編集することができます)
  4. Lesson Detail:レッスンの詳細(編集することができます)
 
-#[データベース定義](https://github.com/tranhuycong/piclap/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
+#[データベース定義](https://github.com/lakazai/piclap/wiki)
